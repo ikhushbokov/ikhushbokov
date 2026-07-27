@@ -7,6 +7,7 @@ CS undergrad at **INHA University in Tashkent**, working as an ML and backend en
 - Built an end-to-end fine-tuning pipeline for 30B–35B parameter MoE models, served with vLLM at ~170 tok/s on a single GPU. Caught a silent FP8 quantization failure that cost 40+ benchmark points before it reached production.
 - Assembled a 500K+ row EN/RU/UZ training corpus from 18+ sources, plus a Latin↔Cyrillic engine for Uzbek validated at 99.8%+ accuracy.
 - Trained a YOLOv8 defect detector to 95% mAP and deployed it on edge hardware with RTSP streaming and live counting.
+- Integrated 360° camera hardware into a Flutter capture app for 3D site scanning, and reworked the upload path so edge devices send large scans straight to the cloud instead of through the phone.
 - Shipped multi-tenant SaaS and analytics backends on async FastAPI, PostgreSQL, and Redis.
 
 **Projects**
